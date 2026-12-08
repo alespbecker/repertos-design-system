@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo · RepertOS</title>
+  <link rel="stylesheet" href="../tokens/repertos.css">
+  <link rel="stylesheet" href="catalog.css">
+  <script type="module" src="catalog.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#principal">Ir para o conteúdo</a>
+  <header><img src="../brand/app-icon.svg" width="36" height="36" alt=""><strong>RepertOS</strong><a href="../wiki/README.md">Wiki</a></header>
+  <main id="principal" tabindex="-1">
+    <div class="intro">
+      <p class="eyebrow">Design System · 1.0.0</p>
+      <h1>Catálogo visual</h1>
+      <p>Explore os ícones de navegação, ensaio e reprodução. Confira a leitura dos componentes nos dois temas.</p>
+    </div>
+    <section aria-labelledby="components">
+      <h2 id="components">Componentes</h2>
+      <div class="samples">
+        <div class="panel">
+          <label for="theme">Tema</label>
+          <select id="theme"><option value="system">Sistema</option><option value="light">Claro</option><option value="dark">Escuro</option></select>
+        </div>
+        <div class="panel">
+          <h3>Etapas de preparação</h3>
+          <ul class="states">
+            <li class="positive">✓ Pronto</li><li class="info">◷ Processando</li><li class="warning">△ Revisar</li><li class="critical">× Falhou</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Ações</h3>
+          <details><summary>Ver exemplo de ação primária</summary><p><a class="primary" href="#icons">Consultar a iconografia</a></p></details>
+        </div>
+      </div>
+    </section>
+    <section aria-labelledby="icons">
+      <h2 id="icons">Iconografia</h2>
+      <p>85 mestres de 24 px e seis variantes ópticas de 16 px.</p>
+      <div class="filters">
+        <label for="query">Buscar por nome ou ID<input id="query" type="search" autocomplete="off"></label>
+        <label for="size">Prancheta<select id="size"><option value="24">24 px</option><option value="16">16 px · variantes</option></select></label>
+      </div>
+      <p id="result" role="status"></p>
+      <div id="gallery"></div>
+    </section>
+  </main>
+</body>
+</html>
