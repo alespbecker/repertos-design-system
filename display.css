@@ -1,0 +1,28 @@
+header, main { max-width: 68rem; padding-inline: clamp(1rem, 4vw, 3rem); margin-inline:auto }
+header { flex-wrap:wrap }
+header strong { font-size:1.2rem; letter-spacing:-.035em }
+nav, footer { display:flex; margin-inline-start:auto; align-items:center; gap:1rem }
+nav a, footer a { padding-block: .75rem; font:var(--r-type-label) }
+a { text-underline-offset: .22em }
+a:hover { text-decoration-thickness: 2px }
+.intro { padding-bottom:.7rem; max-width:43rem }
+.intro p:not(.eyebrow) { color:var(--r-secondary); font-size:1.08rem; line-height:1.55 }
+.eyebrow { text-transform:uppercase; letter-spacing:.1em; margin:0 0 .95rem }
+h1 { font-size:clamp(2rem,5.6vw,3.85rem); letter-spacing:-.055em; line-height:1.05; text-wrap:balance }
+h2 { letter-spacing:-.03em; margin-block:2.3rem 1rem }
+h3 { font:var(--r-type-label) }
+.samples { grid-template-columns: minmax(12rem,1fr) 2fr }
+.samples .panel { display:grid; align-content:center }
+.states { gap:.5rem }
+.states li { padding:.4rem .7rem; font-weight:600 }
+details.panel { padding:.45rem 1rem }
+summary { font:var(--r-type-label); padding:.72rem 0; color:var(--r-accent-text) }
+details[open] { padding-bottom:1.25rem }
+table { width:100%; border-collapse:collapse; margin:.35rem 0 1.2rem; text-align:right; font-variant-numeric:tabular-nums; font-size:.875rem }
+th:first-child { text-align:left; overflow-wrap:anywhere; font-weight:500 }
+td,th { padding:.48rem .17rem; border-bottom:1px solid var(--r-rule) }
+td[data-pass="false"] { color:var(--r-critical-fg); background:var(--r-critical-bg); font-weight:bold }
+.icon-group h3 { font:var(--r-type-section) }
+footer { margin-top:3rem; border-top:1px solid var(--r-rule); justify-content:space-between }
+@media (max-width: 44rem) { .samples { grid-template-columns: 1fr } .tile { padding:.75rem } .grid {grid-template-columns:repeat(auto-fit,minmax(min(100%,10.5rem),1fr))} }
+@media (max-width: 27rem) { header {gap:.55rem} header strong {font-size:1rem} nav { gap:.65rem } nav a {font-size:.83rem} table {font-size:.79rem} .panel {padding:.8rem} }

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RepertOS · Design system</title>
+<meta name="description" content="Explore the status labels, color contrast and icon library behind a music rehearsal interface.">
+<link rel="icon" href="brand/app-icon.svg">
+<link rel="stylesheet" href="tokens/repertos.css">
+<link rel="stylesheet" href="catalog/catalog.css">
+<link rel="stylesheet" href="display.css">
+<script type="module" src="catalog/catalog.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><img src="brand/app-icon.svg" width="34" height="34" alt=""><strong>RepertOS</strong><nav><a href="https://github.com/alespbecker/repertos-design-system/blob/main/design-system/wiki/en.md">Handbook</a><a href="https://github.com/alespbecker/repertos-design-system">GitHub</a></nav></header>
+<main id="main" tabindex="-1">
+<div class="intro">
+  <p class="eyebrow">RepertOS &nbsp;/&nbsp; Design system &nbsp; 1.0.0</p>
+  <h1>Rehearsal interfaces</h1>
+  <p>Before a rehearsal, musicians need to know which songs are ready and which still need work. Try the status labels in both themes, check their contrast and explore the icons.</p>
+  <a href="https://beckoss.lovable.app/">Open the original Beckoss prototype ↗</a>
+</div>
+<section aria-labelledby="status">
+  <h2 id="status">Song status</h2>
+  <div class="samples">
+    <div class="panel"><label for="theme">Theme<select id="theme"><option value="system">Use system setting</option><option value="light">Light</option><option value="dark">Dark</option></select></label></div>
+    <div class="panel"><h3>Preparation</h3>
+      <ul class="states"><li class="positive">✓ Ready</li><li class="info">◷ Processing</li><li class="warning">△ Needs review</li><li class="critical">× Failed</li></ul>
+    </div>
+  </div>
+</section>
+<section aria-labelledby="contrast">
+  <h2 id="contrast">Color contrast</h2>
+  <p>Each theme has 22 foreground and background pairs. The thresholds below apply to these pairs only.</p>
+  <details class="panel"><summary id="checks">Show contrast checks</summary>
+    <div id="ratios"></div>
+    <a href="https://github.com/alespbecker/repertos-design-system/blob/main/design-system/scripts/verify.mjs">Read the test script ↗</a>
+  </details>
+</section>
+<section aria-labelledby="icons">
+  <h2 id="icons">Icon library</h2>
+  <p>Search in English or Portuguese. Six controls also have a compact version drawn for 16 px.</p>
+  <div class="filters">
+    <label for="query">Find an icon<input id="query" type="search" autocomplete="off" placeholder="Try play, setlist or volume"></label>
+    <label for="size">Size<select id="size"><option value="24">24 px</option><option value="16">16 px</option></select></label>
+  </div>
+  <p id="result" role="status"></p>
+  <div id="gallery"></div>
+</section>
+<footer><a href="https://github.com/alespbecker">Alessandro Becker</a><a href="#main">Back to top ↑</a></footer>
+</main>
+</body>
+</html>

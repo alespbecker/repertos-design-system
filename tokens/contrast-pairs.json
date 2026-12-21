@@ -1,0 +1,112 @@
+[
+  {
+    "foreground": "ink",
+    "background": "canvas",
+    "minimum": 4.5
+  },
+  {
+    "foreground": "ink",
+    "background": "panel",
+    "minimum": 4.5
+  },
+  {
+    "foreground": "secondary",
+    "background": "panel",
+    "minimum": 4.5
+  },
+  {
+    "foreground": "muted",
+    "background": "canvas",
+    "minimum": 4.5
+  },
+  {
+    "foreground": "muted",
+    "background": "panel",
+    "minimum": 4.5
+  },
+  {
+    "foreground": "muted",
+    "background": "inset",
+    "minimum": 4.5
+  },
+  {
+    "foreground": "accentText",
+    "background": "canvas",
+    "minimum": 4.5
+  },
+  {
+    "foreground": "accentText",
+    "background": "panel",
+    "minimum": 4.5
+  },
+  {
+    "foreground": "accentText",
+    "background": "selected",
+    "minimum": 4.5
+  },
+  {
+    "foreground": "onAccent",
+    "background": "accent",
+    "minimum": 4.5
+  },
+  {
+    "foreground": "onAccent",
+    "background": "accentHover",
+    "minimum": 4.5
+  },
+  {
+    "foreground": "positiveFg",
+    "background": "positiveBg",
+    "minimum": 4.5
+  },
+  {
+    "foreground": "warningFg",
+    "background": "warningBg",
+    "minimum": 4.5
+  },
+  {
+    "foreground": "criticalFg",
+    "background": "criticalBg",
+    "minimum": 4.5
+  },
+  {
+    "foreground": "infoFg",
+    "background": "infoBg",
+    "minimum": 4.5
+  },
+  {
+    "foreground": "focus",
+    "background": "canvas",
+    "minimum": 3
+  },
+  {
+    "foreground": "focus",
+    "background": "panel",
+    "minimum": 3
+  },
+  {
+    "foreground": "focus",
+    "background": "hover",
+    "minimum": 3
+  },
+  {
+    "foreground": "control",
+    "background": "canvas",
+    "minimum": 3
+  },
+  {
+    "foreground": "control",
+    "background": "panel",
+    "minimum": 3
+  },
+  {
+    "foreground": "control",
+    "background": "inset",
+    "minimum": 3
+  },
+  {
+    "foreground": "wave",
+    "background": "inset",
+    "minimum": 3
+  }
+]
